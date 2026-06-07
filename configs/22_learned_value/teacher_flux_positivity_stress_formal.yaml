@@ -1,0 +1,44 @@
+seed: 7
+device: mps
+grid:
+  num_cells: 8
+  length: 1.0
+time:
+  dt: 0.00075
+  num_steps: 64
+physics:
+  electron_mobility: 1.0
+  ion_mobility: 0.4
+  electron_diffusivity: 0.8
+  ion_diffusivity: 0.2
+  permittivity: 1.0
+  left_potential: 0.0
+  right_potential: -5.5
+  species_boundary_condition: zero_flux
+reference:
+  teacher_grid_factor: 4
+  hidden_flux_scale: 0.15
+  initial_profile_amplitude: 0.22
+  initial_noise_amplitude: 0.06
+  minimum_density: 1.0e-5
+dataset:
+  num_trajectories: 64
+  warmup_steps: 8
+  validation_fraction: 0.2
+  progress_interval_seconds: 10.0
+model:
+  hidden_size: 64
+  num_layers: 3
+  correction_scale: 0.05
+training:
+  batch_size: 32
+  learning_rate: 0.0003
+  epochs: 100
+  weight_decay: 0.0
+  positivity_weight: 0.1
+  conservation_weight: 0.1
+  progress_interval_seconds: 10.0
+evaluation:
+  rollout_steps: 128
+  num_trajectories: 16
+  progress_interval_seconds: 10.0

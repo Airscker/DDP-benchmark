@@ -33,7 +33,7 @@ The current benchmark is a **structure-preserving plasma-transport prototype**, 
 ## Installation
 
 ```bash
-git clone <your-public-repo-url>
+git clone https://github.com/Airscker/DDP-benchmark.git
 cd PINN
 
 python3 -m venv .venv
