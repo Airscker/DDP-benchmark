@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinn-plasma"
+version = "0.1.0"
+description = "Experiment stack for structure-preserving plasma sheath learning"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "matplotlib",
+  "numpy",
+  "pyyaml",
+  "scipy",
+  "torch",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
